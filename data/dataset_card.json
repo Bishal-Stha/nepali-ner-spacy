@@ -1,0 +1,125 @@
+{
+  "name": "nepali-ner-bio",
+  "version": "1.0.0",
+  "language": "ne",
+  "script": "Devanagari",
+  "scheme": "BIO",
+  "entity_types": [
+    "PER",
+    "LOC",
+    "ORG"
+  ],
+  "annotation_guidelines": "data/guidelines.txt",
+  "privacy": "Self-authored public-style sentences only; no private personal data.",
+  "seed": 42,
+  "overall": {
+    "sentences": 200,
+    "tokens": 2213,
+    "entities_total": 322,
+    "entities_by_type": {
+      "PER": 64,
+      "LOC": 137,
+      "ORG": 121
+    },
+    "domains": {
+      "education": 34,
+      "governance": 32,
+      "news": 36,
+      "sports": 34,
+      "tech": 32,
+      "travel": 32
+    },
+    "tag_counts": {
+      "O": 1620,
+      "B-PER": 64,
+      "I-PER": 69,
+      "B-LOC": 137,
+      "I-LOC": 29,
+      "B-ORG": 121,
+      "I-ORG": 173
+    }
+  },
+  "splits": {
+    "train": {
+      "sentences": 139,
+      "tokens": 1538,
+      "entities_total": 226,
+      "entities_by_type": {
+        "PER": 44,
+        "LOC": 97,
+        "ORG": 85
+      },
+      "domains": {
+        "education": 24,
+        "governance": 22,
+        "news": 25,
+        "sports": 24,
+        "tech": 22,
+        "travel": 22
+      },
+      "tag_counts": {
+        "O": 1121,
+        "B-PER": 44,
+        "I-PER": 47,
+        "B-LOC": 97,
+        "I-LOC": 19,
+        "B-ORG": 85,
+        "I-ORG": 125
+      }
+    },
+    "dev": {
+      "sentences": 30,
+      "tokens": 333,
+      "entities_total": 43,
+      "entities_by_type": {
+        "PER": 8,
+        "LOC": 19,
+        "ORG": 16
+      },
+      "domains": {
+        "education": 5,
+        "governance": 5,
+        "news": 5,
+        "sports": 5,
+        "tech": 5,
+        "travel": 5
+      },
+      "tag_counts": {
+        "O": 258,
+        "B-PER": 8,
+        "I-PER": 10,
+        "B-LOC": 19,
+        "I-LOC": 6,
+        "B-ORG": 16,
+        "I-ORG": 16
+      }
+    },
+    "test": {
+      "sentences": 31,
+      "tokens": 342,
+      "entities_total": 53,
+      "entities_by_type": {
+        "PER": 12,
+        "LOC": 21,
+        "ORG": 20
+      },
+      "domains": {
+        "education": 5,
+        "governance": 5,
+        "news": 6,
+        "sports": 5,
+        "tech": 5,
+        "travel": 5
+      },
+      "tag_counts": {
+        "O": 241,
+        "B-PER": 12,
+        "I-PER": 12,
+        "B-LOC": 21,
+        "I-LOC": 4,
+        "B-ORG": 20,
+        "I-ORG": 32
+      }
+    }
+  }
+}

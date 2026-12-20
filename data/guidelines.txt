@@ -1,0 +1,162 @@
+Nepali Named-Entity Recognition (NER) Annotation Guidelines
+Version: 1.0.0
+Scheme: BIO (Begin-Inside-Outside)
+Entity Types: PER, LOC, ORG
+Language: Nepali (Devanagari script)
+
+========================================================================
+1. ENTITY TYPE DEFINITIONS
+========================================================================
+
+1.1 PER (Person)
+  Human individuals, including public figures, athletes, authors,
+  teachers, doctors, politicians, and fictional/invented names used in
+  example sentences.
+  - Include: first name, middle name, and family name.
+    Example: [सीता] [थापा] -> B-PER I-PER
+    Example: [हरी] [प्रसाद] [भण्डारी] -> B-PER I-PER I-PER
+  - Include: single-token names when clearly referring to a person.
+    Example: [आर्यन] -> B-PER
+  - Exclude: honorifics, titles, ranks, and roles (see Section 2.2).
+  - Exclude: generic roles without a name ("शिक्षक", "डाक्टर", "खेलाडी").
+
+1.2 LOC (Location)
+  Geographical places, political boundaries, natural landmarks, roads,
+  temples/heritage sites used as places, and administrative areas.
+  - Include: countries, provinces, districts, cities, towns, villages,
+    tol/wards, mountains, rivers, lakes, national parks, highways,
+    airports (when referring to the physical site or transit point),
+    and monuments/temples.
+    Example: [काठमाडौं] -> B-LOC
+    Example: [पोखरा] -> B-LOC
+    Example: [सगरमाथा] -> B-LOC
+    Example: [फेवा] [ताल] -> B-LOC I-LOC
+    Example: [बागमती] [प्रदेश] -> B-LOC I-LOC
+    Example: [चितवन] [राष्ट्रिय] [निकुञ्ज] -> B-LOC I-LOC I-LOC
+    Example: [पृथ्वी] [राजमार्ग] -> B-LOC I-LOC
+  - Exclude: nationality adjectives unless part of a proper place name
+    (e.g., "नेपाली भाषा" -> O O; "नेपाली टोली" -> O O).
+
+1.3 ORG (Organization)
+  Formal institutions, companies, government bodies, ministries,
+  municipalities (as governing bodies), universities, schools, banks,
+  hospitals, media houses, NGOs, sports clubs/associations, airlines,
+  and political parties.
+  - Example: [नेपाल] [राष्ट्र] [बैंक] -> B-ORG I-ORG I-ORG
+  - Example: [त्रिभुवन] [विश्वविद्यालय] -> B-ORG I-ORG
+  - Example: [शिक्षा] [मन्त्रालय] -> B-ORG I-ORG
+  - Example: [काठमाडौं] [महानगरपालिका] -> B-ORG I-ORG
+  - Example: [वीर] [अस्पताल] -> B-ORG I-ORG
+  - Example: [हिमालय] [टाइम्स] -> B-ORG I-ORG
+  - Exclude: generic nouns alone ("बैंक", "विद्यालय", "सरकार", "मन्त्रालय")
+    when not part of a specific named institution.
+
+========================================================================
+2. DEVANAGARI BOUNDARY RULES
+========================================================================
+
+2.1 Municipal / Administrative Place-vs-Org Rule
+  - "काठमाडौं महानगरपालिका" as a governing authority/office/body that
+    announces policies, runs programs, or signs budgets -> ORG (B-ORG I-ORG).
+  - "काठमाडौं" as a city where an event happens or someone travels -> LOC (B-LOC).
+  - Same rule applies to "पोखरा महानगरपालिका", "ललितपुर महानगरपालिका",
+    "विराटनगर महानगरपालिका", "भक्तपुर नगरपालिका", etc.
+  - When a province or district name denotes geography ("गण्डकी प्रदेशमा",
+    "कास्की जिल्लामा"), tag it as LOC (B-LOC I-LOC).
+
+2.2 Honorifics and Titles
+  Honorifics and professional prefixes immediately before a name are
+  tagged O (outside the PER span):
+  - श्री, श्रीमती, सुश्री
+  - डा., प्रो., प्रा., प्रा.डा., इन्जिनियर
+  - मन्त्री, प्रधानमन्त्री, अध्यक्ष, मेयर, कप्तान, प्रशिक्षक, निर्देशक
+  - पूर्वप्रधानमन्त्री, सांसद, सचिव, न्यायाधीश
+  Example: डा. [प्रदीप] [शर्मा] -> O B-PER I-PER
+  Example: श्री [राम] [बहादुर] [गुरुङ] -> O B-PER I-PER I-PER
+
+2.3 Nepali Postpositions (Case Markers)
+  Nepali postpositions are NOT part of the entity span:
+  - Common postpositions: मा, ले, को, का, की, बाट, लाई, सँग, देखि,
+    सम्म, द्वारा, अनुसार, भित्र, बाहिर, माथि, नजिक
+  - In annotated BIO data, postpositions are separated as standalone
+    tokens and tagged O:
+      काठमाडौं मा -> B-LOC O
+      नेपाल को -> B-ORG or B-LOC O
+      राम ले -> B-PER O
+      पोखरा बाट -> B-LOC O
+  - At inference time, the tokenizer strips unambiguous attached
+    postpositions while preserving exact character offsets into the
+    original Devanagari text.
+
+2.4 Punctuation and Abbreviations
+  - Sentence-ending purna biram (।), commas (,), parentheses, quotes,
+    question marks (?), and exclamation marks (!) are separate O tokens.
+  - Period inside honorific abbreviations (डा., प्रो., प्रा.) stays
+    attached to the abbreviation token (tagged O).
+
+2.5 Nested-Name Policy
+  No nested annotations are allowed; select the single outermost
+  semantic span according to context:
+  - "त्रिभुवन विश्वविद्यालय" -> ORG (NOT [त्रिभुवन]=PER inside ORG)
+  - "महेन्द्र राजमार्ग" -> LOC (NOT [महेन्द्र]=PER inside LOC)
+  - "नेपाल टेलिकम" -> ORG (NOT [नेपाल]=LOC inside ORG)
+  - "पोखरा महानगरपालिका" -> ORG (NOT [पोखरा]=LOC inside ORG)
+  - "ललितपुरको पाटन अस्पताल" -> ललितपुर (LOC), को (O), पाटन अस्पताल (ORG)
+  - "नेपाल सरकारको गृह मन्त्रालय" -> नेपाल सरकार (ORG), को (O), गृह मन्त्रालय (ORG)
+
+2.6 BIO Transition Validity
+  - Valid starts: O, B-PER, B-LOC, B-ORG
+  - I-X may ONLY immediately follow B-X or I-X of the same type X.
+  - Invalid examples: O -> I-PER, B-ORG -> I-LOC, start of sentence I-ORG.
+
+========================================================================
+3. PRIVACY AND DATA SOURCING
+========================================================================
+All sentences in this dataset are self-authored examples using well-known
+public institutions/places in Nepal and invented or public-style names.
+No private phone numbers, emails, personal addresses, or scraped private
+records are included.
+
+========================================================================
+4. TEN WORKED EXAMPLES
+========================================================================
+
+Example 1 (Person + Honorific + Org + Loc)
+  डा. रमा अधिकारी ले त्रिभुवन विश्वविद्यालय बाट स्नातकोत्तर गरिन् ।
+  O   B-PER I-PER O  B-ORG    I-ORG         O    O          O      O
+
+Example 2 (Municipality as ORG vs City as LOC)
+  काठमाडौं महानगरपालिका ले बसन्तपुर मा सरसफाइ अभियान सुरु गर्यो ।
+  B-ORG    I-ORG        O  B-LOC    O  O      O      O    O    O
+
+Example 3 (Banking ORG + Person + Postposition)
+  नेपाल राष्ट्र बैंक का गभर्नर सुशील भट्ट ले नयाँ नीति सार्वजनिक गरे ।
+  B-ORG I-ORG   I-ORG O O     B-PER I-PER O O   O    O         O   O
+
+Example 4 (Sports + Person + ORG + LOC)
+  कप्तान रोहित पौडेल को नेतृत्व मा नेपाल क्रिकेट संघ ले दुबई मा खेल जित्यो ।
+  O      B-PER I-PER O  O       O  B-ORG I-ORG   I-ORG O B-LOC O O  O    O
+
+Example 5 (Nested-name policy: person name inside ORG/LOC)
+  महेन्द्र राजमार्ग हुँदै यात्रु हरू चितवन राष्ट्रिय निकुञ्ज पुगे ।
+  B-LOC    I-LOC    O     O     O   B-LOC I-LOC     I-LOC   O    O
+
+Example 6 (Multiple LOCs with from/to postpositions)
+  पोखरा बाट मुस्ताङ सम्म को यात्रा मा अनिता गुरुङ रमाइन् ।
+  B-LOC O   B-LOC   O    O  O      O  B-PER I-PER O     O
+
+Example 7 (Government Ministry + Media ORG)
+  गृह मन्त्रालय को निर्णय बारे कान्तिपुर दैनिक ले समाचार प्रकाशित गर्यो ।
+  B-ORG I-ORG   O  O      O    B-ORG     I-ORG O  O      O        O    O
+
+Example 8 (Tech Company + University + City)
+  ललितपुर स्थित फ्युजमेसिन्स नेपाल ले पुल्चोक क्याम्पस सँग सहकार्य गर्यो ।
+  B-LOC   O     B-ORG        I-ORG O  B-ORG   I-ORG    O   O       O    O
+
+Example 9 (Health ORG + Honorific + Title)
+  प्रो. विनय कोइराला ले शिक्षण अस्पताल मा नयाँ उपकरण उद्घाटन गरे ।
+  O     B-PER I-PER  O  B-ORG  I-ORG   O  O    O     O       O   O
+
+Example 10 (Airlines + Airport + International LOC)
+  नेपाल एयरलाइन्स को विमान त्रिभुवन अन्तर्राष्ट्रिय विमानस्थल बाट टोकियो उड्यो ।
+  B-ORG I-ORG     O  O    B-LOC   I-LOC            I-LOC     O   B-LOC   O    O

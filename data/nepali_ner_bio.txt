@@ -1,0 +1,2612 @@
+# id=000 domain=news
+नेपाल	B-ORG
+राष्ट्र	I-ORG
+बैंक	I-ORG
+का	O
+गभर्नर	O
+विश्व	B-PER
+पौडेल	I-PER
+ले	O
+नयाँ	O
+मौद्रिक	O
+नीति	O
+सार्वजनिक	O
+गरे	O
+।	O
+
+# id=001 domain=news
+काठमाडौं	B-LOC
+मा	O
+आज	O
+बिहान	O
+हल्का	O
+वर्षा	O
+भयो	O
+।	O
+
+# id=002 domain=news
+कान्तिपुर	B-ORG
+दैनिक	I-ORG
+ले	O
+पोखरा	B-LOC
+को	O
+पर्यटन	O
+व्यवसाय	O
+बारे	O
+विशेष	O
+रिपोर्ट	O
+प्रकाशित	O
+गर्यो	O
+।	O
+
+# id=003 domain=news
+प्रधानमन्त्री	O
+सुशील	B-PER
+कोइराला	I-PER
+को	O
+समयमा	O
+नेपाल	B-LOC
+ले	O
+नयाँ	O
+संविधान	O
+पायो	O
+।	O
+
+# id=004 domain=news
+गोरखापत्र	B-ORG
+संस्थान	I-ORG
+मा	O
+पत्रकार	O
+हरू	O
+को	O
+भेला	O
+सम्पन्न	O
+भएको	O
+छ	O
+।	O
+
+# id=005 domain=news
+बागमती	B-LOC
+प्रदेश	I-LOC
+मा	O
+अविरल	O
+वर्षा	O
+कारण	O
+बाढी	O
+को	O
+जोखिम	O
+बढेको	O
+छ	O
+।	O
+
+# id=006 domain=news
+नेपाल	B-ORG
+विद्युत	I-ORG
+प्राधिकरण	I-ORG
+ले	O
+मर्स्याङ्दी	B-LOC
+करिडोर	O
+को	O
+प्रसारण	O
+लाइन	O
+पूरा	O
+गर्यो	O
+।	O
+
+# id=007 domain=news
+डा.	O
+मनोज	B-PER
+अधिकारी	I-PER
+ले	O
+वीर	B-ORG
+अस्पताल	I-ORG
+बाट	O
+बिरामी	O
+को	O
+स्वास्थ्य	O
+बारे	O
+जानकारी	O
+दिए	O
+।	O
+
+# id=008 domain=news
+बीबीसी	B-ORG
+नेपाली	I-ORG
+सेवा	I-ORG
+सँग	O
+कुराकानी	O
+गर्दै	O
+रमा	B-PER
+भट्टराई	I-PER
+ले	O
+अनुभव	O
+सुनाइन्	O
+।	O
+
+# id=009 domain=news
+विराटनगर	B-LOC
+को	O
+भन्सार	O
+नाका	O
+बाट	O
+व्यापार	O
+कारोबार	O
+बढेको	O
+छ	O
+।	O
+
+# id=010 domain=news
+नेपाल	B-ORG
+टेलिकम	I-ORG
+ले	O
+कर्णाली	B-LOC
+क्षेत्र	O
+मा	O
+फोरजी	O
+सेवा	O
+विस्तार	O
+गर्यो	O
+।	O
+
+# id=011 domain=news
+म्याग्दी	B-LOC
+र	O
+बागलुङ	B-LOC
+जोड्ने	O
+सडक	O
+पहिरो	O
+ले	O
+अवरुद्ध	O
+भएको	O
+छ	O
+।	O
+
+# id=012 domain=news
+सेतोपाटी	B-ORG
+ले	O
+आर्थिक	O
+सर्वेक्षण	O
+को	O
+विस्तृत	O
+विश्लेषण	O
+छापेको	O
+छ	O
+।	O
+
+# id=013 domain=news
+आज	O
+बजार	O
+मा	O
+तरकारी	O
+र	O
+फलफूल	O
+को	O
+मूल्य	O
+सामान्य	O
+रहेको	O
+छ	O
+।	O
+
+# id=014 domain=news
+प्रकाश	B-PER
+दाहाल	I-PER
+र	O
+सुनिता	B-PER
+कार्की	I-PER
+ले	O
+भक्तपुर	B-LOC
+मा	O
+पुस्तक	O
+विमोचन	O
+गरे	O
+।	O
+
+# id=015 domain=news
+हिमालय	B-ORG
+टाइम्स	I-ORG
+का	O
+सम्पादक	O
+अनुप	B-PER
+बराल	I-PER
+ले	O
+समारोह	O
+मा	O
+मन्तव्य	O
+दिए	O
+।	O
+
+# id=016 domain=news
+वीरगञ्ज	B-LOC
+मा	O
+औद्योगिक	O
+प्रदर्शनी	O
+भोलि	O
+देखि	O
+सुरु	O
+हुँदैछ	O
+।	O
+
+# id=017 domain=news
+नेपाल	B-ORG
+प्रहरी	I-ORG
+ले	O
+ललितपुर	B-LOC
+बाट	O
+हराएका	O
+कागजात	O
+फेला	O
+पारेको	O
+जनायो	O
+।	O
+
+# id=018 domain=news
+रातोपाटी	B-ORG
+का	O
+अनुसार	O
+रुपन्देही	B-LOC
+मा	O
+गहुँ	O
+उत्पादन	O
+बढेको	O
+छ	O
+।	O
+
+# id=019 domain=news
+श्रीमती	O
+कमला	B-PER
+श्रेष्ठ	I-PER
+ले	O
+धरान	B-LOC
+मा	O
+सामुदायिक	O
+पुस्तकालय	O
+स्थापना	O
+गरिन्	O
+।	O
+
+# id=020 domain=news
+इलाम	B-LOC
+मा	O
+चिया	O
+किसान	O
+हरू	O
+ले	O
+उचित	O
+मूल्य	O
+को	O
+माग	O
+गरेका	O
+छन्	O
+।	O
+
+# id=021 domain=news
+नेपाल	B-ORG
+उद्योग	I-ORG
+वाणिज्य	I-ORG
+महासंघ	I-ORG
+ले	O
+बजेट	O
+माथिको	O
+सुझाव	O
+सरकार	O
+लाई	O
+बुझायो	O
+।	O
+
+# id=022 domain=news
+बर्खा	O
+याम	O
+सुरु	O
+भएसँगै	O
+किसान	O
+हरू	O
+रोपाइँ	O
+मा	O
+व्यस्त	O
+भएका	O
+छन्	O
+।	O
+
+# id=023 domain=news
+जनकपुर	B-LOC
+मा	O
+रामनवमी	O
+मेला	O
+को	O
+तयारी	O
+तीव्र	O
+पारिएको	O
+छ	O
+।	O
+
+# id=024 domain=news
+राष्ट्रिय	B-ORG
+समाचार	I-ORG
+समिति	I-ORG
+ले	O
+देशभर	O
+का	O
+समाचार	O
+संकलन	O
+गर्छ	O
+।	O
+
+# id=025 domain=news
+दिनेश	B-PER
+न्यौपाने	I-PER
+ले	O
+नागरिक	B-ORG
+दैनिक	I-ORG
+बाट	O
+पत्रकारिता	O
+पुरस्कार	O
+जिते	O
+।	O
+
+# id=026 domain=news
+सुर्खेत	B-LOC
+मा	O
+नयाँ	O
+शीतभण्डार	O
+निर्माण	O
+कार्य	O
+अन्तिम	O
+चरण	O
+मा	O
+पुगेको	O
+छ	O
+।	O
+
+# id=027 domain=news
+नेपाल	B-ORG
+बैंक	I-ORG
+लिमिटेड	I-ORG
+ले	O
+डिजिटल	O
+बचत	O
+खाता	O
+सुरु	O
+गरेको	O
+छ	O
+।	O
+
+# id=028 domain=news
+नेपालगञ्ज	B-LOC
+मा	O
+गर्मी	O
+बढेपछि	O
+विद्यालय	O
+हरू	O
+को	O
+समय	O
+परिवर्तन	O
+गरियो	O
+।	O
+
+# id=029 domain=news
+अध्यक्ष	O
+राजेन्द्र	B-PER
+खनाल	I-PER
+ले	O
+नबिल	B-ORG
+बैंक	I-ORG
+को	O
+वार्षिक	O
+साधारण	O
+सभा	O
+उद्घाटन	O
+गरे	O
+।	O
+
+# id=030 domain=news
+दार्चुला	B-LOC
+मा	O
+झोलुङ्गे	O
+पुल	O
+निर्माण	O
+पछि	O
+स्थानीय	O
+लाई	O
+सहज	O
+भयो	O
+।	O
+
+# id=031 domain=news
+रेडियो	B-ORG
+नेपाल	I-ORG
+बाट	O
+बिहान	O
+सात	O
+बजे	O
+समाचार	O
+प्रसारण	O
+हुन्छ	O
+।	O
+
+# id=032 domain=news
+सविना	B-PER
+लामा	I-PER
+ले	O
+हेटौंडा	B-LOC
+मा	O
+महिला	O
+उद्यमी	O
+सम्मेलन	O
+को	O
+नेतृत्व	O
+गरिन्	O
+।	O
+
+# id=033 domain=news
+सशस्त्र	B-ORG
+प्रहरी	I-ORG
+बल	I-ORG
+ले	O
+सिन्धुपाल्चोक	B-LOC
+मा	O
+उद्धार	O
+कार्य	O
+सञ्चालन	O
+गर्यो	O
+।	O
+
+# id=034 domain=news
+स्थानीय	O
+बजार	O
+मा	O
+धान	O
+र	O
+मकै	O
+को	O
+कारोबार	O
+स्थिर	O
+देखिएको	O
+छ	O
+।	O
+
+# id=035 domain=news
+बुटवल	B-LOC
+स्थित	O
+औद्योगिक	O
+क्षेत्र	O
+मा	O
+नयाँ	O
+कारखाना	O
+खुलेको	O
+छ	O
+।	O
+
+# id=036 domain=sports
+कप्तान	O
+रोहित	B-PER
+पौडेल	I-PER
+को	O
+नेतृत्व	O
+मा	O
+नेपाल	B-ORG
+क्रिकेट	I-ORG
+संघ	I-ORG
+ले	O
+महत्वपूर्ण	O
+शृंखला	O
+जित्यो	O
+।	O
+
+# id=037 domain=sports
+सन्दीप	B-PER
+लामिछाने	I-PER
+ले	O
+कीर्तिपुर	B-LOC
+मा	O
+उत्कृष्ट	O
+बलिङ	O
+प्रदर्शन	O
+गरे	O
+।	O
+
+# id=038 domain=sports
+त्रिभुवन	B-ORG
+आर्मी	I-ORG
+क्लब	I-ORG
+ले	O
+मनाङ	B-ORG
+मर्स्याङ्दी	I-ORG
+क्लब	I-ORG
+लाई	O
+दुई	O
+गोल	O
+ले	O
+हरायो	O
+।	O
+
+# id=039 domain=sports
+दशरथ	B-LOC
+रंगशाला	I-LOC
+मा	O
+आज	O
+साँझ	O
+फुटबल	O
+फाइनल	O
+खेल	O
+हुँदैछ	O
+।	O
+
+# id=040 domain=sports
+दीपेन्द्र	B-PER
+सिंह	I-PER
+ऐरी	I-PER
+ले	O
+दुबई	B-LOC
+मा	O
+अर्धशतक	O
+प्रहार	O
+गरे	O
+।	O
+
+# id=041 domain=sports
+प्रशिक्षक	O
+मोन्टी	B-PER
+देसाइ	I-PER
+ले	O
+काठमाडौं	B-LOC
+मा	O
+अभ्यास	O
+सत्र	O
+सञ्चालन	O
+गरे	O
+।	O
+
+# id=042 domain=sports
+नेपाल	B-ORG
+पुलिस	I-ORG
+क्लब	I-ORG
+का	O
+खेलाडी	O
+अञ्जन	B-PER
+विष्ट	I-PER
+ले	O
+निर्णायक	O
+गोल	O
+गरे	O
+।	O
+
+# id=043 domain=sports
+पोखरा	B-LOC
+रंगशाला	I-LOC
+मा	O
+महिला	O
+भलिबल	O
+प्रतियोगिता	O
+सुरु	O
+भएको	O
+छ	O
+।	O
+
+# id=044 domain=sports
+सावित्रा	B-PER
+भण्डारी	I-PER
+ले	O
+फ्रान्स	B-LOC
+को	O
+लिग	O
+मा	O
+शानदार	O
+प्रदर्शन	O
+गरिन्	O
+।	O
+
+# id=045 domain=sports
+एभरेस्ट	B-ORG
+प्रिमियर	I-ORG
+लिग	I-ORG
+ले	O
+नयाँ	O
+सिजन	O
+को	O
+तालिका	O
+सार्वजनिक	O
+गर्यो	O
+।	O
+
+# id=046 domain=sports
+आसिफ	B-PER
+शेख	I-PER
+र	O
+कुशल	B-PER
+भुर्तेल	I-PER
+ले	O
+ओपनिङ	O
+साझेदारी	O
+मा	O
+शतक	O
+जोडे	O
+।	O
+
+# id=047 domain=sports
+अखिल	B-ORG
+नेपाल	I-ORG
+फुटबल	I-ORG
+संघ	I-ORG
+ले	O
+युवा	O
+टोली	O
+लाई	O
+बैंकक	B-LOC
+पठाउने	O
+निर्णय	O
+गर्यो	O
+।	O
+
+# id=048 domain=sports
+धनगढी	B-LOC
+मा	O
+क्रिकेट	O
+स्टेडियम	O
+निर्माण	O
+का	O
+लागि	O
+सहयोग	O
+जुटिरहेको	O
+छ	O
+।	O
+
+# id=049 domain=sports
+सशस्त्र	B-ORG
+प्रहरी	I-ORG
+क्लब	I-ORG
+ले	O
+विराटनगर	B-LOC
+मा	O
+आयोजित	O
+कप	O
+उचाल्यो	O
+।	O
+
+# id=050 domain=sports
+अरुणा	B-PER
+शाही	I-PER
+को	O
+कप्तानी	O
+मा	O
+नेपाली	O
+महिला	O
+टोली	O
+ले	O
+पदक	O
+जित्यो	O
+।	O
+
+# id=051 domain=sports
+खेलाडी	O
+हरू	O
+ले	O
+नियमित	O
+अभ्यास	O
+बाट	O
+शारीरिक	O
+क्षमता	O
+बढाउँछन्	O
+।	O
+
+# id=052 domain=sports
+सोमपाल	B-PER
+कामी	I-PER
+ले	O
+टोकियो	B-LOC
+को	O
+भ्रमण	O
+पछि	O
+अभ्यास	O
+सुरु	O
+गरे	O
+।	O
+
+# id=053 domain=sports
+नेपाल	B-ORG
+ओलम्पिक	I-ORG
+कमिटी	I-ORG
+ले	O
+पेरिस	B-LOC
+जाने	O
+खेलाडी	O
+लाई	O
+बिदाइ	O
+गर्यो	O
+।	O
+
+# id=054 domain=sports
+किरण	B-PER
+चेम्जोङ	I-PER
+ले	O
+थ्री	B-ORG
+स्टार	I-ORG
+क्लब	I-ORG
+बाट	O
+व्यावसायिक	O
+खेल	O
+खेलेका	O
+थिए	O
+।	O
+
+# id=055 domain=sports
+चितवन	B-LOC
+को	O
+मैदान	O
+मा	O
+अन्डर	O
+नाइन्टिन	O
+क्रिकेट	O
+छनोट	O
+सम्पन्न	O
+भयो	O
+।	O
+
+# id=056 domain=sports
+करण	B-PER
+केसी	I-PER
+को	O
+अन्तिम	O
+ओभर	O
+ले	O
+दर्शक	O
+लाई	O
+उत्साहित	O
+बनायो	O
+।	O
+
+# id=057 domain=sports
+मच्छिन्द्र	B-ORG
+क्लब	I-ORG
+ले	O
+सहिद	O
+स्मारक	O
+लिग	O
+को	O
+उपाधि	O
+रक्षा	O
+गर्यो	O
+।	O
+
+# id=058 domain=sports
+भैरहवा	B-LOC
+मा	O
+राष्ट्रिय	O
+बक्सिङ	O
+च्याम्पियनसिप	O
+अर्को	O
+हप्ता	O
+सुरु	O
+हुन्छ	O
+।	O
+
+# id=059 domain=sports
+अन्जु	B-PER
+तामाङ	I-PER
+ले	O
+कोलम्बो	B-LOC
+मा	O
+रजत	O
+पदक	O
+हासिल	O
+गरिन्	O
+।	O
+
+# id=060 domain=sports
+नेपाल	B-ORG
+भलिबल	I-ORG
+संघ	I-ORG
+ले	O
+ललितपुर	B-LOC
+मा	O
+प्रशिक्षण	O
+शिविर	O
+राख्यो	O
+।	O
+
+# id=061 domain=sports
+गुलशन	B-PER
+झा	I-PER
+ले	O
+कम	O
+उमेर	O
+मै	O
+राष्ट्रिय	O
+टोली	O
+मा	O
+स्थान	O
+बनाए	O
+।	O
+
+# id=062 domain=sports
+आज	O
+को	O
+खेल	O
+मा	O
+वर्षा	O
+कारण	O
+ओभर	O
+घटाइएको	O
+थियो	O
+।	O
+
+# id=063 domain=sports
+सिमरा	B-LOC
+मा	O
+गोल्डकप	O
+फुटबल	O
+प्रतियोगिता	O
+भव्य	O
+रूप	O
+ले	O
+सम्पन्न	O
+भयो	O
+।	O
+
+# id=064 domain=sports
+प्रिन्सेस	B-PER
+राई	I-PER
+ले	O
+नेपाल	B-ORG
+तेक्वान्दो	I-ORG
+संघ	I-ORG
+बाट	O
+स्वर्ण	O
+जितिन्	O
+।	O
+
+# id=065 domain=sports
+नेपाल	B-ORG
+प्रिमियर	I-ORG
+लिग	I-ORG
+मा	O
+जनकपुर	B-ORG
+बोल्ट्स	I-ORG
+ले	O
+पहिलो	O
+जित	O
+दर्ता	O
+गर्यो	O
+।	O
+
+# id=066 domain=sports
+ललित	B-PER
+राजवंशी	I-PER
+ले	O
+मुम्बई	B-LOC
+को	O
+अभ्यास	O
+खेल	O
+मा	O
+तीन	O
+विकेट	O
+लिए	O
+।	O
+
+# id=067 domain=sports
+पाल्पा	B-LOC
+मा	O
+म्याराथन	O
+दौड	O
+मा	O
+सयौं	O
+धावक	O
+सहभागी	O
+भए	O
+।	O
+
+# id=068 domain=sports
+अन्तर्राष्ट्रिय	B-ORG
+क्रिकेट	I-ORG
+परिषद्	I-ORG
+ले	O
+काठमाडौं	B-LOC
+को	O
+मैदान	O
+को	O
+निरीक्षण	O
+गर्यो	O
+।	O
+
+# id=069 domain=sports
+रचना	B-PER
+मल्ल	I-PER
+ले	O
+पोखरा	B-ORG
+राइनोज	I-ORG
+लाई	O
+समर्थन	O
+गरिन्	O
+।	O
+
+# id=070 domain=education
+डा.	O
+रमा	B-PER
+अधिकारी	I-PER
+ले	O
+त्रिभुवन	B-ORG
+विश्वविद्यालय	I-ORG
+बाट	O
+स्नातकोत्तर	O
+गरिन्	O
+।	O
+
+# id=071 domain=education
+काठमाडौं	B-ORG
+विश्वविद्यालय	I-ORG
+ले	O
+धुलिखेल	B-LOC
+मा	O
+नयाँ	O
+अनुसन्धान	O
+केन्द्र	O
+खोलेको	O
+छ	O
+।	O
+
+# id=072 domain=education
+प्रो.	O
+हरि	B-PER
+प्रसाद	I-PER
+शिल्पकार	I-PER
+ले	O
+पुल्चोक	B-ORG
+क्याम्पस	I-ORG
+मा	O
+विज्ञान	O
+पढाउँछन्	O
+।	O
+
+# id=073 domain=education
+शिक्षा	B-ORG
+मन्त्रालय	I-ORG
+ले	O
+सामुदायिक	O
+विद्यालय	O
+का	O
+लागि	O
+नयाँ	O
+पाठ्यक्रम	O
+ल्यायो	O
+।	O
+
+# id=074 domain=education
+आकृति	B-PER
+थापा	I-PER
+ले	O
+पोखरा	B-ORG
+विश्वविद्यालय	I-ORG
+बाट	O
+इन्जिनियरिङ	O
+पूरा	O
+गरिन्	O
+।	O
+
+# id=075 domain=education
+ललितपुर	B-LOC
+को	O
+पाटन	B-ORG
+संयुक्त	I-ORG
+क्याम्पस	I-ORG
+मा	O
+विद्यार्थी	O
+हरू	O
+को	O
+भेला	O
+भयो	O
+।	O
+
+# id=076 domain=education
+प्रा.डा.	O
+रामेश्वर	B-PER
+पोखरेल	I-PER
+ले	O
+कीर्तिपुर	B-LOC
+मा	O
+इतिहास	O
+विषय	O
+मा	O
+प्रवचन	O
+दिए	O
+।	O
+
+# id=077 domain=education
+पूर्वाञ्चल	B-ORG
+विश्वविद्यालय	I-ORG
+ले	O
+विराटनगर	B-LOC
+मा	O
+परीक्षा	O
+तालिका	O
+सार्वजनिक	O
+गर्यो	O
+।	O
+
+# id=078 domain=education
+विवेक	B-PER
+शर्मा	I-PER
+ले	O
+सेन्ट	B-ORG
+जेभियर्स	I-ORG
+कलेज	I-ORG
+मा	O
+छात्रवृत्ति	O
+पाए	O
+।	O
+
+# id=079 domain=education
+मध्यपश्चिम	B-ORG
+विश्वविद्यालय	I-ORG
+को	O
+केन्द्रीय	O
+कार्यालय	O
+सुर्खेत	B-LOC
+मा	O
+छ	O
+।	O
+
+# id=080 domain=education
+श्री	O
+गोपाल	B-PER
+बहादुर	I-PER
+राई	I-PER
+ले	O
+धनकुटा	B-LOC
+मा	O
+माध्यमिक	O
+विद्यालय	O
+सञ्चालन	O
+गरे	O
+।	O
+
+# id=081 domain=education
+सुदूरपश्चिम	B-ORG
+विश्वविद्यालय	I-ORG
+ले	O
+महेन्द्रनगर	B-LOC
+मा	O
+विज्ञान	O
+प्रदर्शनी	O
+गर्यो	O
+।	O
+
+# id=082 domain=education
+निरज	B-PER
+गौतम	I-PER
+ले	O
+पाटन	B-ORG
+स्वास्थ्य	I-ORG
+विज्ञान	I-ORG
+प्रतिष्ठान	I-ORG
+मा	O
+एमबीबीएस	O
+पढेका	O
+हुन्	O
+।	O
+
+# id=083 domain=education
+राष्ट्रिय	B-ORG
+परीक्षा	I-ORG
+बोर्ड	I-ORG
+ले	O
+भक्तपुर	B-LOC
+बाट	O
+एसईई	O
+नतिजा	O
+प्रकाशन	O
+गर्यो	O
+।	O
+
+# id=084 domain=education
+नियमित	O
+अध्ययन	O
+र	O
+अभ्यास	O
+ले	O
+विद्यार्थी	O
+को	O
+आत्मविश्वास	O
+बढाउँछ	O
+।	O
+
+# id=085 domain=education
+लुम्बिनी	B-ORG
+बौद्ध	I-ORG
+विश्वविद्यालय	I-ORG
+रुपन्देही	B-LOC
+को	O
+लुम्बिनी	B-LOC
+मा	O
+अवस्थित	O
+छ	O
+।	O
+
+# id=086 domain=education
+प्रा.	O
+सुशीला	B-PER
+पन्त	I-PER
+ले	O
+पद्मकन्या	B-ORG
+क्याम्पस	I-ORG
+मा	O
+साहित्य	O
+सम्मेलन	O
+को	O
+अध्यक्षता	O
+गरिन्	O
+।	O
+
+# id=087 domain=education
+प्रज्वल	B-PER
+केसी	I-PER
+बुटवल	B-ORG
+बहुमुखी	I-ORG
+क्याम्पस	I-ORG
+बाट	O
+अर्थशास्त्र	O
+मा	O
+उत्तीर्ण	O
+भए	O
+।	O
+
+# id=088 domain=education
+नेपाल	B-ORG
+संस्कृत	I-ORG
+विश्वविद्यालय	I-ORG
+को	O
+मुख्यालय	O
+दाङ	B-LOC
+मा	O
+रहेको	O
+छ	O
+।	O
+
+# id=089 domain=education
+चितवन	B-LOC
+स्थित	O
+कृषि	B-ORG
+तथा	I-ORG
+वन	I-ORG
+विज्ञान	I-ORG
+विश्वविद्यालय	I-ORG
+ले	O
+बीउ	O
+अनुसन्धान	O
+गर्छ	O
+।	O
+
+# id=090 domain=education
+डा.	O
+तारानाथ	B-PER
+घिमिरे	I-PER
+ले	O
+शिक्षण	B-ORG
+अस्पताल	I-ORG
+मा	O
+चिकित्सा	O
+शिक्षा	O
+बारे	O
+बोले	O
+।	O
+
+# id=091 domain=education
+श्रुति	B-PER
+महर्जन	I-PER
+ले	O
+बर्लिन	B-LOC
+गएर	O
+विद्यावारिधि	O
+गर्ने	O
+योजना	O
+बनाइन्	O
+।	O
+
+# id=092 domain=education
+विश्वविद्यालय	B-ORG
+अनुदान	I-ORG
+आयोग	I-ORG
+ले	O
+सानोठिमी	B-LOC
+बाट	O
+अनुदान	O
+वितरण	O
+गर्छ	O
+।	O
+
+# id=093 domain=education
+मिलन	B-PER
+बन्जारा	I-PER
+ले	O
+त्रिचन्द्र	B-ORG
+क्याम्पस	I-ORG
+मा	O
+भौतिकशास्त्र	O
+पढाउँछन्	O
+।	O
+
+# id=094 domain=education
+ब्रिटिस	B-ORG
+काउन्सिल	I-ORG
+नेपाल	I-ORG
+ले	O
+काठमाडौं	B-LOC
+मा	O
+शिक्षक	O
+तालिम	O
+आयोजना	O
+गर्यो	O
+।	O
+
+# id=095 domain=education
+सोलुखुम्बु	B-LOC
+का	O
+विद्यार्थी	O
+हरू	O
+ले	O
+अनलाइन	O
+माध्यम	O
+बाट	O
+गणित	O
+पढे	O
+।	O
+
+# id=096 domain=education
+अन्जली	B-PER
+बस्नेत	I-PER
+ले	O
+अस्कल	B-ORG
+क्याम्पस	I-ORG
+मा	O
+कम्प्युटर	O
+विज्ञान	O
+छानिन्	O
+।	O
+
+# id=097 domain=education
+सीटीईभीटी	B-ORG
+ले	O
+ताप्लेजुङ	B-LOC
+मा	O
+प्राविधिक	O
+तालिम	O
+केन्द्र	O
+विस्तार	O
+गर्यो	O
+।	O
+
+# id=098 domain=education
+पुस्तकालय	O
+मा	O
+शान्त	O
+वातावरण	O
+भएकाले	O
+पढ्न	O
+सजिलो	O
+हुन्छ	O
+।	O
+
+# id=099 domain=education
+श्री	O
+केशव	B-PER
+राज	I-PER
+पाण्डे	I-PER
+गण्डकी	B-ORG
+बोर्डिङ	I-ORG
+स्कूल	I-ORG
+का	O
+पूर्व	O
+विद्यार्थी	O
+हुन्	O
+।	O
+
+# id=100 domain=education
+इलाम	B-LOC
+मा	O
+महेन्द्र	B-ORG
+रत्न	I-ORG
+बहुमुखी	I-ORG
+क्याम्पस	I-ORG
+ले	O
+दीक्षान्त	O
+समारोह	O
+गर्यो	O
+।	O
+
+# id=101 domain=education
+पूजा	B-PER
+निरौला	I-PER
+ले	O
+नेपाल	B-ORG
+कानून	I-ORG
+क्याम्पस	I-ORG
+बाट	O
+अधिवक्ता	O
+परीक्षा	O
+पास	O
+गरिन्	O
+।	O
+
+# id=102 domain=education
+माइती	B-ORG
+नेपाल	I-ORG
+र	O
+विद्यालय	O
+मिलेर	O
+काभ्रे	B-LOC
+मा	O
+सचेतना	O
+कार्यक्रम	O
+चलाए	O
+।	O
+
+# id=103 domain=education
+डा.	O
+सुबोध	B-PER
+देवकोटा	I-PER
+ले	O
+अक्सफोर्ड	B-LOC
+मा	O
+शोधपत्र	O
+प्रस्तुत	O
+गरे	O
+।	O
+
+# id=104 domain=tech
+ललितपुर	B-LOC
+स्थित	O
+फ्युजमेसिन्स	B-ORG
+नेपाल	I-ORG
+ले	O
+पुल्चोक	B-ORG
+क्याम्पस	I-ORG
+सँग	O
+सहकार्य	O
+गर्यो	O
+।	O
+
+# id=105 domain=tech
+समीर	B-PER
+मास्के	I-PER
+ले	O
+कृत्रिम	O
+बुद्धिमत्ता	O
+शिक्षा	O
+बारे	O
+काठमाडौं	B-LOC
+मा	O
+कार्यशाला	O
+लिए	O
+।	O
+
+# id=106 domain=tech
+इसेवा	B-ORG
+ले	O
+पोखरा	B-LOC
+का	O
+साना	O
+व्यवसायी	O
+लाई	O
+डिजिटल	O
+भुक्तानी	O
+सेवा	O
+दियो	O
+।	O
+
+# id=107 domain=tech
+खल्ती	B-ORG
+ले	O
+नयाँ	O
+सुरक्षा	O
+सुविधा	O
+सहित	O
+मोबाइल	O
+एप	O
+अद्यावधिक	O
+गर्यो	O
+।	O
+
+# id=108 domain=tech
+इन्जिनियर	O
+आयुष	B-PER
+सुवेदी	I-PER
+ले	O
+लीपफ्रग	B-ORG
+टेक्नोलोजी	I-ORG
+मा	O
+डेटा	O
+पाइपलाइन	O
+बनाए	O
+।	O
+
+# id=109 domain=tech
+एनसेल	B-ORG
+ले	O
+लुम्बिनी	B-LOC
+र	O
+चितवन	B-LOC
+मा	O
+उच्च	O
+गतिको	O
+इन्टरनेट	O
+परीक्षण	O
+गर्यो	O
+।	O
+
+# id=110 domain=tech
+वर्ल्डलिंक	B-ORG
+ले	O
+जुम्ला	B-LOC
+सम्म	O
+फाइबर	O
+इन्टरनेट	O
+पुर्याएको	O
+छ	O
+।	O
+
+# id=111 domain=tech
+कृति	B-PER
+बज्राचार्य	I-PER
+ले	O
+लिस्बोन	B-LOC
+बाट	O
+नेपाल	B-LOC
+का	O
+स्टार्टअप	O
+लाई	O
+लगानी	O
+गरिन्	O
+।	O
+
+# id=112 domain=tech
+नेपाल	B-ORG
+क्लियरिङ	I-ORG
+हाउस	I-ORG
+ले	O
+कनेक्ट	O
+आइपीएस	O
+प्रणाली	O
+को	O
+क्षमता	O
+विस्तार	O
+गर्यो	O
+।	O
+
+# id=113 domain=tech
+क्लाउडफ्याक्ट्री	B-ORG
+नेपाल	I-ORG
+ले	O
+ललितपुर	B-LOC
+बाट	O
+विश्वभर	O
+डेटा	O
+सेवा	O
+दिन्छ	O
+।	O
+
+# id=114 domain=tech
+रोजन	B-PER
+शाक्य	I-PER
+ले	O
+कोटेशन	B-ORG
+टेक	I-ORG
+मा	O
+ओपन	O
+सोर्स	O
+सफ्टवेयर	O
+सार्वजनिक	O
+गरे	O
+।	O
+
+# id=115 domain=tech
+विराटनगर	B-LOC
+का	O
+युवा	O
+हरू	O
+ले	O
+कृषि	O
+प्रविधि	O
+बारे	O
+ह्याकाथन	O
+आयोजना	O
+गरे	O
+।	O
+
+# id=116 domain=tech
+दराज	B-ORG
+नेपाल	I-ORG
+ले	O
+दसैं	O
+अफर	O
+का	O
+लागि	O
+गोदाम	O
+प्रविधि	O
+सुधार	O
+गर्यो	O
+।	O
+
+# id=117 domain=tech
+पठाओ	B-ORG
+नेपाल	I-ORG
+ले	O
+काठमाडौं	B-LOC
+मा	O
+इलेक्ट्रिक	O
+राइड	O
+सेवा	O
+थपेको	O
+छ	O
+।	O
+
+# id=118 domain=tech
+सफ्टवेयर	O
+विकास	O
+मा	O
+स्वचालित	O
+परीक्षण	O
+ले	O
+त्रुटि	O
+घटाउन	O
+मद्दत	O
+गर्छ	O
+।	O
+
+# id=119 domain=tech
+सुमन	B-PER
+ढकाल	I-PER
+ले	O
+भायनेट	B-ORG
+को	O
+साइबर	O
+सुरक्षा	O
+टोली	O
+को	O
+नेतृत्व	O
+गर्छन्	O
+।	O
+
+# id=120 domain=tech
+नेपाल	B-ORG
+दूरसञ्चार	I-ORG
+प्राधिकरण	I-ORG
+ले	O
+डिजिटल	O
+सुरक्षा	O
+मापदण्ड	O
+जारी	O
+गर्यो	O
+।	O
+
+# id=121 domain=tech
+बेंगलुरु	B-LOC
+बाट	O
+फर्केर	O
+निश्चल	B-PER
+रञ्जित	I-PER
+ले	O
+भक्तपुर	B-LOC
+मा	O
+स्टार्टअप	O
+सुरु	O
+गरे	O
+।	O
+
+# id=122 domain=tech
+सफ्टवेरिका	B-ORG
+कलेज	I-ORG
+ले	O
+रोबोटिक्स	O
+प्रदर्शनी	O
+मा	O
+विद्यार्थी	O
+का	O
+प्रोजेक्ट	O
+देखायो	O
+।	O
+
+# id=123 domain=tech
+फोन्पे	B-ORG
+ले	O
+नेपाल	B-LOC
+र	O
+भारत	B-LOC
+बीच	O
+क्यूआर	O
+भुक्तानी	O
+सहज	O
+बनायो	O
+।	O
+
+# id=124 domain=tech
+अभिलाषा	B-PER
+खरेल	I-PER
+ले	O
+कोड	B-ORG
+हिमालय	I-ORG
+मा	O
+मशीन	O
+लर्निङ	O
+तालिम	O
+दिइन्	O
+।	O
+
+# id=125 domain=tech
+सूचना	B-ORG
+तथा	I-ORG
+सञ्चार	I-ORG
+प्रविधि	I-ORG
+मन्त्रालय	I-ORG
+ले	O
+डेटा	O
+सेन्टर	O
+विस्तार	O
+गर्ने	O
+घोषणा	O
+गर्यो	O
+।	O
+
+# id=126 domain=tech
+हेटौंडा	B-LOC
+मा	O
+डिजिटल	O
+साक्षरता	O
+अभियान	O
+मा	O
+महिला	O
+हरू	O
+सहभागी	O
+भए	O
+।	O
+
+# id=127 domain=tech
+गुगल	B-ORG
+को	O
+डेभलपर	O
+समूह	O
+ले	O
+काठमाडौं	B-LOC
+मा	O
+वार्षिक	O
+कार्यक्रम	O
+गर्यो	O
+।	O
+
+# id=128 domain=tech
+पवन	B-PER
+तिमिल्सिना	I-PER
+ले	O
+नेपाली	O
+भाषा	O
+को	O
+भ्वाइस	O
+मोडल	O
+बारे	O
+अनुसन्धान	O
+गरे	O
+।	O
+
+# id=129 domain=tech
+कग्निटिभ	B-ORG
+नेपाल	I-ORG
+ले	O
+अस्पताल	O
+हरू	O
+को	O
+लागि	O
+अपोइन्टमेन्ट	O
+एप	O
+तयार	O
+पार्यो	O
+।	O
+
+# id=130 domain=tech
+नयाँ	O
+प्रविधि	O
+ले	O
+दैनिक	O
+कार्यालय	O
+कार्य	O
+छिटो	O
+र	O
+पारदर्शी	O
+बनाएको	O
+छ	O
+।	O
+
+# id=131 domain=tech
+सिंगापुर	B-LOC
+का	O
+लगानीकर्ता	O
+ले	O
+युपा	B-ORG
+नेपाल	I-ORG
+को	O
+कार्यशैली	O
+को	O
+प्रशंसा	O
+गरे	O
+।	O
+
+# id=132 domain=tech
+सबैको	B-ORG
+डिजिटल	I-ORG
+ले	O
+दाङ	B-LOC
+मा	O
+स्मार्ट	O
+कक्षा	O
+निर्माण	O
+गर्यो	O
+।	O
+
+# id=133 domain=tech
+डा.	O
+बिपिन	B-PER
+अर्याल	I-PER
+ले	O
+डियरवाक	B-ORG
+इन्स्टिच्युट	I-ORG
+मा	O
+डेटा	O
+विज्ञान	O
+पढाउँछन्	O
+।	O
+
+# id=134 domain=tech
+मर्कन्टायल	B-ORG
+अफिस	I-ORG
+सिस्टम्स	I-ORG
+ले	O
+ललितपुर	B-LOC
+मा	O
+क्लाउड	O
+सर्भर	O
+स्तरोन्नति	O
+गर्यो	O
+।	O
+
+# id=135 domain=tech
+स्नेहा	B-PER
+श्रेष्ठ	I-PER
+ले	O
+नेपाल	B-ORG
+ओपन	I-ORG
+सोर्स	I-ORG
+कम्युनिटी	I-ORG
+मा	O
+कोड	O
+योगदान	O
+गरिन्	O
+।	O
+
+# id=136 domain=travel
+पोखरा	B-LOC
+बाट	O
+मुस्ताङ	B-LOC
+सम्म	O
+को	O
+यात्रा	O
+मा	O
+अनिता	B-PER
+गुरुङ	I-PER
+रमाइन्	O
+।	O
+
+# id=137 domain=travel
+नेपाल	B-ORG
+एयरलाइन्स	I-ORG
+को	O
+विमान	O
+त्रिभुवन	B-LOC
+अन्तर्राष्ट्रिय	I-LOC
+विमानस्थल	I-LOC
+बाट	O
+टोकियो	B-LOC
+उड्यो	O
+।	O
+
+# id=138 domain=travel
+महेन्द्र	B-LOC
+राजमार्ग	I-LOC
+हुँदै	O
+यात्रु	O
+हरू	O
+चितवन	B-LOC
+राष्ट्रिय	I-LOC
+निकुञ्ज	I-LOC
+पुगे	O
+।	O
+
+# id=139 domain=travel
+फेवा	B-LOC
+ताल	I-LOC
+मा	O
+डुंगा	O
+सयर	O
+गर्न	O
+आन्तरिक	O
+पर्यटक	O
+को	O
+भीड	O
+लाग्यो	O
+।	O
+
+# id=140 domain=travel
+बुद्ध	B-ORG
+एयर	I-ORG
+ले	O
+काठमाडौं	B-LOC
+देखि	O
+धनगढी	B-LOC
+सम्म	O
+दैनिक	O
+उडान	O
+थप्यो	O
+।	O
+
+# id=141 domain=travel
+सगरमाथा	B-LOC
+राष्ट्रिय	I-LOC
+निकुञ्ज	I-LOC
+घुम्न	O
+हजारौं	O
+पदयात्री	O
+लुक्ला	B-LOC
+पुग्छन्	O
+।	O
+
+# id=142 domain=travel
+दावा	B-PER
+शेर्पा	I-PER
+ले	O
+नाम्चे	B-LOC
+बजार	I-LOC
+मा	O
+पर्यटक	O
+हरू	O
+लाई	O
+मार्गनिर्देशन	O
+गरे	O
+।	O
+
+# id=143 domain=travel
+पशुपतिनाथ	B-LOC
+मन्दिर	I-LOC
+परिसर	O
+मा	O
+साँझ	O
+आरती	O
+हेर्न	O
+दर्शनार्थी	O
+आए	O
+।	O
+
+# id=144 domain=travel
+यती	B-ORG
+एयरलाइन्स	I-ORG
+ले	O
+नेपालगञ्ज	B-LOC
+बाट	O
+पर्वतीय	O
+उडान	O
+सुरु	O
+गर्यो	O
+।	O
+
+# id=145 domain=travel
+पृथ्वी	B-LOC
+राजमार्ग	I-LOC
+मर्मत	O
+भइरहेकाले	O
+यात्रा	O
+मा	O
+केही	O
+ढिलाइ	O
+भयो	O
+।	O
+
+# id=146 domain=travel
+माइकल	B-PER
+एन्डरसन	I-PER
+रारा	B-LOC
+ताल	I-LOC
+को	O
+सुन्दरता	O
+देखेर	O
+दङ्ग	O
+परे	O
+।	O
+
+# id=147 domain=travel
+नेपाल	B-ORG
+पर्यटन	I-ORG
+बोर्ड	I-ORG
+ले	O
+सोलुखुम्बु	B-LOC
+मा	O
+होमस्टे	O
+प्रवर्द्धन	O
+गर्यो	O
+।	O
+
+# id=148 domain=travel
+बौद्धनाथ	B-LOC
+स्तुपा	I-LOC
+बिहानै	O
+देखि	O
+श्रद्धालु	O
+र	O
+पर्यटक	O
+ले	O
+भरिएको	O
+हुन्छ	O
+।	O
+
+# id=149 domain=travel
+घोरेपानी	B-LOC
+र	O
+पुनहिल	B-LOC
+बाट	O
+हिमशृंखला	O
+को	O
+मनमोहक	O
+दृश्य	O
+देखिन्छ	O
+।	O
+
+# id=150 domain=travel
+श्री	B-ORG
+एयरलाइन्स	I-ORG
+ले	O
+भद्रपुर	B-LOC
+बाट	O
+बिहान	O
+को	O
+उडान	O
+समय	O
+परिवर्तन	O
+गर्यो	O
+।	O
+
+# id=151 domain=travel
+बिदा	O
+मा	O
+परिवार	O
+सँग	O
+पहाडी	O
+ठाउँ	O
+घुम्न	O
+जानु	O
+रमाइलो	O
+हुन्छ	O
+।	O
+
+# id=152 domain=travel
+सौराहा	B-LOC
+मा	O
+हात्ती	O
+सफारी	O
+र	O
+थारु	O
+संस्कृति	O
+पर्यटक	O
+को	O
+आकर्षण	O
+हुन्	O
+।	O
+
+# id=153 domain=travel
+संगीता	B-PER
+मगर	I-PER
+ले	O
+बन्दीपुर	B-LOC
+मा	O
+साना	O
+गेस्ट	O
+हाउस	O
+सञ्चालन	O
+गर्छिन्	O
+।	O
+
+# id=154 domain=travel
+गोसाइँकुण्ड	B-LOC
+यात्रा	O
+का	O
+लागि	O
+रसुवा	B-LOC
+मा	O
+यात्रु	O
+हरू	O
+जम्मा	O
+भए	O
+।	O
+
+# id=155 domain=travel
+जनकपुरधाम	B-LOC
+को	O
+जानकी	B-LOC
+मन्दिर	I-LOC
+मा	O
+धार्मिक	O
+पर्यटक	O
+को	O
+संख्या	O
+बढ्यो	O
+।	O
+
+# id=156 domain=travel
+तारा	B-ORG
+एयर	I-ORG
+को	O
+उडान	O
+जोमसोम	B-LOC
+मा	O
+मौसम	O
+खराब	O
+भएपछि	O
+रोकियो	O
+।	O
+
+# id=157 domain=travel
+खप्तड	B-LOC
+राष्ट्रिय	I-LOC
+निकुञ्ज	I-LOC
+सुदूरपश्चिम	B-LOC
+को	O
+प्रमुख	O
+पर्यटकीय	O
+गन्तव्य	O
+हो	O
+।	O
+
+# id=158 domain=travel
+विक्रम	B-PER
+लिम्बु	I-PER
+ले	O
+कञ्चनजंघा	B-LOC
+आधार	O
+शिविर	O
+सम्म	O
+पदयात्रा	O
+पूरा	O
+गरे	O
+।	O
+
+# id=159 domain=travel
+भक्तपुर	B-LOC
+दरबार	I-LOC
+क्षेत्र	I-LOC
+मा	O
+पुराना	O
+काष्ठकला	O
+देखेर	O
+पर्यटक	O
+मोहित	O
+भए	O
+।	O
+
+# id=160 domain=travel
+पाटन	B-LOC
+दरबार	I-LOC
+क्षेत्र	I-LOC
+मा	O
+साँझ	O
+पर्यटक	O
+हरू	O
+ले	O
+तस्वीर	O
+खिचे	O
+।	O
+
+# id=161 domain=travel
+नगरकोट	B-LOC
+बाट	O
+बिहान	O
+को	O
+सूर्योदय	O
+हेर्न	O
+यात्रु	O
+राति	O
+नै	O
+पुग्छन्	O
+।	O
+
+# id=162 domain=travel
+मौसम	O
+सफा	O
+भएको	O
+दिन	O
+हिमाल	O
+को	O
+दृश्य	O
+निकै	O
+प्रस्ट	O
+देखिन्छ	O
+।	O
+
+# id=163 domain=travel
+बर्दिया	B-LOC
+राष्ट्रिय	I-LOC
+निकुञ्ज	I-LOC
+मा	O
+बाघ	O
+हेर्न	O
+विदेशी	O
+पर्यटक	O
+आएका	O
+छन्	O
+।	O
+
+# id=164 domain=travel
+एलिना	B-PER
+तामाङ	I-PER
+ले	O
+लाङटाङ	B-LOC
+उपत्यका	O
+को	O
+यात्रा	O
+वृत्तान्त	O
+लेखिन्	O
+।	O
+
+# id=165 domain=travel
+हिमालय	B-ORG
+एयरलाइन्स	I-ORG
+ले	O
+दोहा	B-LOC
+र	O
+बेइजिङ	B-LOC
+उडान	O
+नियमित	O
+गर्यो	O
+।	O
+
+# id=166 domain=travel
+कोशी	B-LOC
+टप्पु	I-LOC
+क्षेत्र	O
+चरा	O
+अवलोकन	O
+का	O
+लागि	O
+प्रसिद्ध	O
+छ	O
+।	O
+
+# id=167 domain=travel
+मनकामना	B-LOC
+मन्दिर	I-LOC
+जान	O
+यात्रु	O
+हरू	O
+कुरिनटार	B-LOC
+बाट	O
+केबलकार	O
+चढ्छन्	O
+।	O
+
+# id=168 domain=governance
+काठमाडौं	B-ORG
+महानगरपालिका	I-ORG
+ले	O
+बसन्तपुर	B-LOC
+मा	O
+सरसफाइ	O
+अभियान	O
+सुरु	O
+गर्यो	O
+।	O
+
+# id=169 domain=governance
+गृह	B-ORG
+मन्त्रालय	I-ORG
+को	O
+निर्णय	O
+बारे	O
+कान्तिपुर	B-ORG
+दैनिक	I-ORG
+ले	O
+समाचार	O
+प्रकाशित	O
+गर्यो	O
+।	O
+
+# id=170 domain=governance
+ललितपुर	B-ORG
+महानगरपालिका	I-ORG
+ले	O
+पुराना	O
+पाटी	O
+पौवा	O
+पुनर्निर्माण	O
+मा	O
+बजेट	O
+छुट्यायो	O
+।	O
+
+# id=171 domain=governance
+अर्थ	B-ORG
+मन्त्रालय	I-ORG
+ले	O
+आगामी	O
+आर्थिक	O
+वर्ष	O
+को	O
+राजस्व	O
+लक्ष्य	O
+सार्वजनिक	O
+गर्यो	O
+।	O
+
+# id=172 domain=governance
+पोखरा	B-ORG
+महानगरपालिका	I-ORG
+ले	O
+फेवा	B-LOC
+ताल	I-LOC
+संरक्षण	O
+का	O
+लागि	O
+समिति	O
+गठन	O
+गर्यो	O
+।	O
+
+# id=173 domain=governance
+निर्वाचन	B-ORG
+आयोग	I-ORG
+ले	O
+काठमाडौं	B-LOC
+मा	O
+मतदाता	O
+नामावली	O
+अद्यावधिक	O
+सुरु	O
+गर्यो	O
+।	O
+
+# id=174 domain=governance
+स्वास्थ्य	B-ORG
+तथा	I-ORG
+जनसंख्या	I-ORG
+मन्त्रालय	I-ORG
+ले	O
+कर्णाली	B-LOC
+मा	O
+खोप	O
+अभियान	O
+चलायो	O
+।	O
+
+# id=175 domain=governance
+मेयर	O
+बालेन्द्र	B-PER
+शाह	I-PER
+ले	O
+काठमाडौं	B-LOC
+का	O
+सडक	O
+पेटी	O
+व्यवस्थित	O
+गर्ने	O
+बताए	O
+।	O
+
+# id=176 domain=governance
+भक्तपुर	B-ORG
+नगरपालिका	I-ORG
+ले	O
+सम्पदा	O
+क्षेत्र	O
+मा	O
+सवारी	O
+प्रवेश	O
+नियन्त्रण	O
+गर्यो	O
+।	O
+
+# id=177 domain=governance
+परराष्ट्र	B-ORG
+मन्त्रालय	I-ORG
+ले	O
+जेनेभा	B-LOC
+सम्मेलन	O
+मा	O
+नेपाली	O
+प्रतिनिधिमण्डल	O
+पठायो	O
+।	O
+
+# id=178 domain=governance
+सर्वोच्च	B-ORG
+अदालत	I-ORG
+ले	O
+सार्वजनिक	O
+जग्गा	O
+संरक्षण	O
+बारे	O
+महत्वपूर्ण	O
+आदेश	O
+दियो	O
+।	O
+
+# id=179 domain=governance
+अख्तियार	B-ORG
+दुरुपयोग	I-ORG
+अनुसन्धान	I-ORG
+आयोग	I-ORG
+ले	O
+टंगाल	B-LOC
+बाट	O
+प्रतिवेदन	O
+सार्वजनिक	O
+गर्यो	O
+।	O
+
+# id=180 domain=governance
+रक्षा	B-ORG
+मन्त्रालय	I-ORG
+का	O
+सचिव	O
+किरण	B-PER
+राज	I-PER
+शर्मा	I-PER
+ले	O
+बैठक	O
+को	O
+अध्यक्षता	O
+गरे	O
+।	O
+
+# id=181 domain=governance
+विराटनगर	B-ORG
+महानगरपालिका	I-ORG
+ले	O
+डुबान	O
+समस्या	O
+समाधान	O
+का	O
+लागि	O
+नाला	O
+सफाइ	O
+गर्यो	O
+।	O
+
+# id=182 domain=governance
+ऊर्जा	B-ORG
+मन्त्रालय	I-ORG
+ले	O
+संखुवासभा	B-LOC
+का	O
+जलविद्युत	O
+आयोजना	O
+को	O
+अनुगमन	O
+गर्यो	O
+।	O
+
+# id=183 domain=governance
+नागरिक	O
+सेवा	O
+प्रवाह	O
+लाई	O
+छिटो	O
+र	O
+सरल	O
+बनाउन	O
+सबै	O
+तह	O
+ले	O
+ध्यान	O
+दिनुपर्छ	O
+।	O
+
+# id=184 domain=governance
+कृषि	B-ORG
+तथा	I-ORG
+पशुपन्छी	I-ORG
+विकास	I-ORG
+मन्त्रालय	I-ORG
+ले	O
+किसान	O
+लाई	O
+रासायनिक	O
+मल	O
+वितरण	O
+गर्यो	O
+।	O
+
+# id=185 domain=governance
+लोक	B-ORG
+सेवा	I-ORG
+आयोग	I-ORG
+ले	O
+कमलपोखरी	B-LOC
+बाट	O
+परीक्षा	O
+को	O
+नतिजा	O
+निकाल्यो	O
+।	O
+
+# id=186 domain=governance
+धरान	B-ORG
+उपमहानगरपालिका	I-ORG
+ले	O
+खानेपानी	O
+पाइप	O
+विस्तार	O
+को	O
+काम	O
+अघि	O
+बढायो	O
+।	O
+
+# id=187 domain=governance
+भौतिक	B-ORG
+पूर्वाधार	I-ORG
+मन्त्रालय	I-ORG
+ले	O
+हुलाकी	B-LOC
+राजमार्ग	I-LOC
+को	O
+प्रगति	O
+समीक्षा	O
+गर्यो	O
+।	O
+
+# id=188 domain=governance
+सांसद	O
+गगन	B-PER
+थापा	I-PER
+ले	O
+बानेश्वर	B-LOC
+स्थित	O
+संसद्	O
+भवन	O
+मा	O
+आफ्नो	O
+धारणा	O
+राखे	O
+।	O
+
+# id=189 domain=governance
+सङ्घीय	B-ORG
+संसद्	I-ORG
+को	O
+हिउँदे	O
+अधिवेशन	O
+मा	O
+नयाँ	O
+विधेयक	O
+माथि	O
+छलफल	O
+भयो	O
+।	O
+
+# id=190 domain=governance
+भरतपुर	B-ORG
+महानगरपालिका	I-ORG
+ले	O
+चितवन	B-LOC
+मा	O
+हरियाली	O
+पार्क	O
+विस्तार	O
+गर्यो	O
+।	O
+
+# id=191 domain=governance
+श्रम	B-ORG
+मन्त्रालय	I-ORG
+ले	O
+वैदेशिक	O
+रोजगारी	O
+मा	O
+जाने	O
+श्रमिक	O
+का	O
+लागि	O
+हेल्पडेस्क	O
+खोल्यो	O
+।	O
+
+# id=192 domain=governance
+महालेखा	B-ORG
+परीक्षकको	I-ORG
+कार्यालय	I-ORG
+ले	O
+वार्षिक	O
+लेखापरीक्षण	O
+प्रतिवेदन	O
+बुझायो	O
+।	O
+
+# id=193 domain=governance
+जनकपुरधाम	B-ORG
+उपमहानगरपालिका	I-ORG
+ले	O
+नगर	O
+सरसफाइ	O
+मा	O
+नागरिक	O
+को	O
+साथ	O
+माग्यो	O
+।	O
+
+# id=194 domain=governance
+वन	B-ORG
+तथा	I-ORG
+वातावरण	I-ORG
+मन्त्रालय	I-ORG
+ले	O
+जलवायु	O
+परिवर्तन	O
+नीति	O
+अद्यावधिक	O
+गर्यो	O
+।	O
+
+# id=195 domain=governance
+पूर्वप्रधानमन्त्री	O
+माधव	B-PER
+नेपाल	I-PER
+ले	O
+सिंहदरबार	B-LOC
+मा	O
+सर्वदलीय	O
+बैठक	O
+मा	O
+भाग	O
+लिए	O
+।	O
+
+# id=196 domain=governance
+गण्डकी	B-ORG
+प्रदेश	I-ORG
+सरकार	I-ORG
+ले	O
+पोखरा	B-LOC
+मा	O
+पर्यटन	O
+वर्ष	O
+घोषणा	O
+गर्यो	O
+।	O
+
+# id=197 domain=governance
+लुम्बिनी	B-ORG
+प्रदेश	I-ORG
+सरकार	I-ORG
+ले	O
+दाङ	B-LOC
+बाट	O
+प्रशासनिक	O
+सेवा	O
+सुरु	O
+गर्यो	O
+।	O
+
+# id=198 domain=governance
+उद्योग	B-ORG
+मन्त्रालय	I-ORG
+ले	O
+साना	O
+उद्योग	O
+दर्ता	O
+प्रक्रिया	O
+अनलाइन	O
+बनायो	O
+।	O
+
+# id=199 domain=governance
+पारदर्शिता	O
+र	O
+जवाफदेहिता	O
+ले	O
+स्थानीय	O
+शासन	O
+लाई	O
+बलियो	O
+बनाउँछ	O
+।	O
