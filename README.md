@@ -26,4 +26,9 @@ Nepali Named-Entity Recognition (`PER`, `LOC`, `ORG`) built on a validated BIO d
 - `src/train_eval.py` — compares the gazetteer baseline and trained sequence tagger on the identical held-out test split, measures latency (mean/p95 ms), and writes `results/eval_report.json` and `results/eval_report.txt`.
 - `app/main.py` — FastAPI service (`GET /health`, `POST /extract`, inline HTML demo at `GET /`) returning character-offset entity spans and escaped `<mark>` highlight HTML.
 
-> Status: train/eval runner and FastAPI highlighter complete.
+## Tests & CI
+
+- `tests/` — pytest suite covering BIO transition validation, disjoint splits, tokenizer offset preservation, hand-computed span-exact entity P/R/F1 & error taxonomy, trained-vs-gazetteer comparison, and FastAPI endpoint safety.
+- `.github/workflows/ci.yml` — runs the sole-`README.md` check, dataset validation, JSONL offset check, pytest, and the train/eval benchmark on every push/PR.
+
+> Status: pytest suite and CI workflow complete.
