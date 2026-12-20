@@ -21,4 +21,9 @@ Nepali Named-Entity Recognition (`PER`, `LOC`, `ORG`) built on a validated BIO d
 - `src/convert_to_spacy.py` — validates JSONL character offsets and exports `DocBin` (`.spacy`) files when `spacy` is installed.
 - `config/spacy_ner.cfg` — ready-to-use spaCy v3 training config template (`lang = "ne"`, `tok2vec` + `ner`).
 
-> Status: sequence tagger and spaCy converter/config complete.
+## Training, Evaluation & API
+
+- `src/train_eval.py` — compares the gazetteer baseline and trained sequence tagger on the identical held-out test split, measures latency (mean/p95 ms), and writes `results/eval_report.json` and `results/eval_report.txt`.
+- `app/main.py` — FastAPI service (`GET /health`, `POST /extract`, inline HTML demo at `GET /`) returning character-offset entity spans and escaped `<mark>` highlight HTML.
+
+> Status: train/eval runner and FastAPI highlighter complete.
