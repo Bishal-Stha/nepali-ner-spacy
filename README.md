@@ -15,4 +15,10 @@ Nepali Named-Entity Recognition (`PER`, `LOC`, `ORG`) built on a validated BIO d
 - `src/metrics.py` — strict span-exact entity-level Precision, Recall, and F1 per type (`PER`, `LOC`, `ORG`) plus micro/macro overall and a mutually exclusive error taxonomy (`boundary_error`, `type_confusion`, `missed_entity`, `spurious_entity`).
 - `src/gazetteer.py` — rule and gazetteer baseline using curated Nepal locations, organization head suffixes, honorific triggers, and common surnames.
 
-> Status: span-exact metrics and gazetteer baseline complete.
+## Models & spaCy Compatibility
+
+- `src/tagger.py` — feature-based BIO sequence tagger (`DictVectorizer` + `LogisticRegression`, ±2 context window, Devanagari prefixes/suffixes, word shape, honorific/postposition/gazetteer cues, and BIO-constrained Viterbi decoding).
+- `src/convert_to_spacy.py` — validates JSONL character offsets and exports `DocBin` (`.spacy`) files when `spacy` is installed.
+- `config/spacy_ner.cfg` — ready-to-use spaCy v3 training config template (`lang = "ne"`, `tok2vec` + `ner`).
+
+> Status: sequence tagger and spaCy converter/config complete.
