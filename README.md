@@ -10,4 +10,9 @@ Nepali Named-Entity Recognition (`PER`, `LOC`, `ORG`) built on a validated BIO d
 - `data/split_indices.json` — deterministic domain-stratified 70/15/15 split (`seed=42`).
 - `data/dataset_card.json` — exact dataset and split statistics.
 
-> Status: dataset, guidelines, and BIO validator complete.
+## Evaluation & Baseline
+
+- `src/metrics.py` — strict span-exact entity-level Precision, Recall, and F1 per type (`PER`, `LOC`, `ORG`) plus micro/macro overall and a mutually exclusive error taxonomy (`boundary_error`, `type_confusion`, `missed_entity`, `spurious_entity`).
+- `src/gazetteer.py` — rule and gazetteer baseline using curated Nepal locations, organization head suffixes, honorific triggers, and common surnames.
+
+> Status: span-exact metrics and gazetteer baseline complete.
