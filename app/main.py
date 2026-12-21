@@ -135,88 +135,433 @@ DEMO_HTML = """<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nepali NER Highlighter</title>
   <style>
-    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; }
-    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); max-width: 780px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,0.04); margin-bottom: 1rem; }
-    h1 { font-size: 1.5rem; margin: 0 0 0.25rem; }
-    .sub { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
-    textarea { width: 100%; min-height: 100px; font-size: 1rem; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px; box-sizing: border-box; font-family: inherit; }
-    .actions { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.75rem; }
-    button { padding: 0.5rem 0.95rem; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; font-size: 0.9rem; }
-    button.primary { background: #0f172a; color: #fff; border-color: #0f172a; }
-    .legend { display: flex; gap: 0.6rem; font-size: 0.85rem; margin-bottom: 0.75rem; }
-    .badge, .ent { padding: 0.1rem 0.35rem; border-radius: 5px; font-weight: 500; }
-    .ent-PER, .b-PER { background: #dbeafe; color: #1e3a8a; }
-    .ent-LOC, .b-LOC { background: #dcfce7; color: #14532d; }
-    .ent-ORG, .b-ORG { background: #fef3c7; color: #78350f; }
-    .ent-tag { font-size: 0.68rem; font-weight: 700; margin-left: 0.25rem; opacity: 0.8; letter-spacing: 0.03em; }
-    #output { font-size: 1.15rem; min-height: 2rem; white-space: pre-wrap; }
-    #warn { color: #b45309; background: #fffbeb; border: 1px solid #fde68a; padding: 0.5rem 0.75rem; border-radius: 8px; margin-bottom: 0.75rem; display: none; font-size: 0.9rem; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-    th, td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--border); }
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --surface: #0f172a;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --per-bg: rgba(59, 130, 246, 0.18);
+      --per-fg: #93c5fd;
+      --per-bd: rgba(59, 130, 246, 0.45);
+      --loc-bg: rgba(16, 185, 129, 0.18);
+      --loc-fg: #6ee7b7;
+      --loc-bd: rgba(16, 185, 129, 0.45);
+      --org-bg: rgba(245, 158, 11, 0.18);
+      --org-fg: #fcd34d;
+      --org-bd: rgba(245, 158, 11, 0.45);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .model-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.875rem;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+      transition: border-color 0.15s ease;
+    }
+    .nav-links a:hover {
+      border-color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    label {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+    .b-PER, .ent-PER { background: var(--per-bg); color: var(--per-fg); border-color: var(--per-bd); }
+    .b-LOC, .ent-LOC { background: var(--loc-bg); color: var(--loc-fg); border-color: var(--loc-bd); }
+    .b-ORG, .ent-ORG { background: var(--org-bg); color: var(--org-fg); border-color: var(--org-bd); }
+    textarea {
+      width: 100%;
+      min-height: 112px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      font-family: inherit;
+      resize: vertical;
+    }
+    textarea:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+    .samples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 16px;
+    }
+    .sample-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.84rem;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sample-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .primary-btn {
+      background: var(--accent);
+      color: #0f172a;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .primary-btn:hover {
+      background: var(--accent-hover);
+    }
+    .primary-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    .status-text {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .hidden { display: none; }
+    .warning-box {
+      margin-bottom: 14px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: rgba(234, 179, 8, 0.12);
+      border: 1px solid rgba(234, 179, 8, 0.4);
+      color: #fde047;
+      font-size: 0.88rem;
+    }
+    .error-box {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      color: #fca5a5;
+      font-size: 0.88rem;
+    }
+    .output-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    #output {
+      font-size: 1.15rem;
+      line-height: 2;
+      min-height: 2.5rem;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    mark.ent {
+      display: inline;
+      padding: 0.12em 0.42em;
+      margin: 0 0.08em;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      font-weight: 500;
+    }
+    mark.ent-PER { background: var(--per-bg); color: var(--per-fg); border-color: var(--per-bd); }
+    mark.ent-LOC { background: var(--loc-bg); color: var(--loc-fg); border-color: var(--loc-bd); }
+    mark.ent-ORG { background: var(--org-bg); color: var(--org-fg); border-color: var(--org-bd); }
+    .ent-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      margin-left: 0.35rem;
+      opacity: 0.88;
+      letter-spacing: 0.04em;
+      vertical-align: middle;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .table-wrap {
+      margin-top: 16px;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    thead {
+      background: var(--surface);
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .span-cell {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media (max-width: 600px) {
+      body { padding: 16px 12px; }
+      .card { padding: 16px; }
+      h1 { font-size: 1.4rem; }
+      #output { font-size: 1.05rem; padding: 12px; }
+      th, td { padding: 8px 10px; }
+    }
   </style>
 </head>
 <body>
-  <h1>Nepali NER Highlighter</h1>
-  <p class="sub">Extract <strong>PER</strong>, <strong>LOC</strong>, and <strong>ORG</strong> entities from Devanagari Nepali text.</p>
-  <div class="card">
-    <div class="legend">
-      <span class="badge b-PER">PER (Person)</span>
-      <span class="badge b-LOC">LOC (Location)</span>
-      <span class="badge b-ORG">ORG (Organization)</span>
-    </div>
-    <textarea id="input">डा. प्रवीण अधिकारी ले विराटनगर स्थित कोशी अस्पताल बाट काठमाडौं महानगरपालिका को स्वास्थ्य अभियान बारे जानकारी दिए ।</textarea>
-    <div class="actions">
-      <button class="primary" id="run">Highlight Entities</button>
-      <button type="button" data-sample="कप्तान रोहित पौडेल ले पोखरा रंगशाला मा नेपाल क्रिकेट संघ को खेल जिते ।">Sports example</button>
-      <button type="button" data-sample="काठमाडौंमा नेपाल राष्ट्र बैंकको बैठक सम्पन्न भयो।">Attached postpositions</button>
-      <button type="button" data-sample="Kathmandu ma program bhayo">Roman Nepali test</button>
-    </div>
+  <div class="container">
+    <header>
+      <div>
+        <div class="title-row">
+          <h1>Nepali NER Highlighter</h1>
+          <span class="model-badge">nepali-bio-logreg-viterbi</span>
+        </div>
+        <p class="subtitle">Extract <strong>PER</strong>, <strong>LOC</strong>, and <strong>ORG</strong> entities from Devanagari Nepali text.</p>
+      </div>
+      <nav class="nav-links">
+        <a href="/docs">API Docs (/docs)</a>
+        <a href="/health">Health (/health)</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <div class="card-top">
+        <label for="input">Enter Devanagari Nepali text</label>
+        <div class="legend" aria-label="Entity legend">
+          <span class="badge b-PER">PER · Person</span>
+          <span class="badge b-LOC">LOC · Location</span>
+          <span class="badge b-ORG">ORG · Organization</span>
+        </div>
+      </div>
+
+      <textarea id="input" placeholder="यहाँ देवनागरी नेपाली वाक्य लेख्नुहोस्...">डा. प्रवीण अधिकारी ले विराटनगर स्थित कोशी अस्पताल बाट काठमाडौं महानगरपालिका को स्वास्थ्य अभियान बारे जानकारी दिए ।</textarea>
+
+      <div class="samples" aria-label="Sample Nepali sentences">
+        <button type="button" class="sample-btn" data-sample="डा. प्रवीण अधिकारी ले विराटनगर स्थित कोशी अस्पताल बाट काठमाडौं महानगरपालिका को स्वास्थ्य अभियान बारे जानकारी दिए ।">स्वास्थ्य अभियान (Health)</button>
+        <button type="button" class="sample-btn" data-sample="कप्तान रोहित पौडेल ले पोखरा रंगशाला मा नेपाल क्रिकेट संघ को खेल जिते ।">खेलकुद (Sports)</button>
+        <button type="button" class="sample-btn" data-sample="काठमाडौंमा नेपाल राष्ट्र बैंकको बैठक सम्पन्न भयो।">विभक्ति सहित (Postpositions)</button>
+        <button type="button" class="sample-btn" data-sample="Kathmandu ma program bhayo">Roman Nepali check</button>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="primary-btn" id="run">Highlight Entities</button>
+        <span id="status-text" class="status-text"></span>
+      </div>
+      <div id="error-box" class="error-box hidden"></div>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <div id="warn" class="warning-box hidden"></div>
+      <div class="output-label">Highlighted Entities</div>
+      <div id="output"></div>
+      <div id="table-wrap" class="table-wrap hidden">
+        <table id="tbl">
+          <thead>
+            <tr>
+              <th>Text</th>
+              <th>Label</th>
+              <th>Span</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
   </div>
-  <div class="card">
-    <div id="warn"></div>
-    <div id="output"></div>
-    <table id="tbl" style="margin-top:0.75rem; display:none;">
-      <thead><tr><th>Entity</th><th>Label</th><th>Offsets</th></tr></thead>
-      <tbody id="tbody"></tbody>
-    </table>
-  </div>
+
   <script>
     const input = document.getElementById('input');
+    const runBtn = document.getElementById('run');
+    const statusText = document.getElementById('status-text');
+    const errorBox = document.getElementById('error-box');
     const output = document.getElementById('output');
     const warn = document.getElementById('warn');
-    const tbl = document.getElementById('tbl');
+    const tableWrap = document.getElementById('table-wrap');
     const tbody = document.getElementById('tbody');
 
     async function run() {
-      const res = await fetch('/extract', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text: input.value })
-      });
-      const data = await res.json();
-      output.innerHTML = data.html || '<span style="color:#94a3b8;">No output.</span>';
-      if (data.warning) { warn.textContent = data.warning; warn.style.display = 'block'; }
-      else { warn.style.display = 'none'; }
-      tbody.innerHTML = '';
-      if (data.entities.length) {
-        tbl.style.display = 'table';
-        for (const e of data.entities) {
-          const tr = document.createElement('tr');
-          const td1 = document.createElement('td'); td1.textContent = e.text;
-          const td2 = document.createElement('td'); td2.textContent = e.label;
-          const td3 = document.createElement('td'); td3.textContent = `${e.start}–${e.end}`;
-          tr.append(td1, td2, td3);
-          tbody.appendChild(tr);
+      errorBox.classList.add('hidden');
+      runBtn.disabled = true;
+      statusText.textContent = 'Extracting...';
+
+      try {
+        const res = await fetch('/extract', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text: input.value })
+        });
+        if (!res.ok) {
+          throw new Error(`Request failed with status ${res.status}`);
         }
-      } else {
-        tbl.style.display = 'none';
+        const data = await res.json();
+        output.innerHTML = data.html || '<span style="color:#94a3b8;">No output.</span>';
+
+        if (data.warning) {
+          warn.textContent = data.warning;
+          warn.classList.remove('hidden');
+        } else {
+          warn.classList.add('hidden');
+        }
+
+        tbody.innerHTML = '';
+        if (data.entities && data.entities.length) {
+          tableWrap.classList.remove('hidden');
+          for (const e of data.entities) {
+            const tr = document.createElement('tr');
+            const td1 = document.createElement('td');
+            td1.textContent = e.text;
+
+            const td2 = document.createElement('td');
+            const badge = document.createElement('span');
+            badge.className = `badge b-${e.label}`;
+            badge.textContent = e.label;
+            td2.appendChild(badge);
+
+            const td3 = document.createElement('td');
+            td3.className = 'span-cell';
+            td3.textContent = `${e.start}–${e.end}`;
+
+            tr.append(td1, td2, td3);
+            tbody.appendChild(tr);
+          }
+        } else {
+          tableWrap.classList.add('hidden');
+        }
+        statusText.textContent = '';
+      } catch (err) {
+        statusText.textContent = '';
+        errorBox.textContent = err instanceof Error ? err.message : 'Extraction failed.';
+        errorBox.classList.remove('hidden');
+      } finally {
+        runBtn.disabled = false;
       }
     }
 
-    document.getElementById('run').addEventListener('click', run);
+    runBtn.addEventListener('click', run);
     document.querySelectorAll('[data-sample]').forEach(btn => {
-      btn.addEventListener('click', () => { input.value = btn.dataset.sample; run(); });
+      btn.addEventListener('click', () => {
+        input.value = btn.dataset.sample || '';
+        run();
+      });
     });
     run();
   </script>
