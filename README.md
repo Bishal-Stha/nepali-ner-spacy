@@ -2,6 +2,8 @@
 
 Nepali Named-Entity Recognition (`PER`, `LOC`, `ORG`) built on a validated BIO dataset, a rule/gazetteer baseline, a trained feature-based sequence tagger with BIO-constrained Viterbi decoding, strict span-exact entity evaluation, and a FastAPI HTML highlighter demo.
 
+**Live Demo:** [https://nepali-ner-spacy.vercel.app](https://nepali-ner-spacy.vercel.app) (`GET /`, `GET /health`, `POST /extract`)
+
 ## Architecture & Repository Layout
 
 - **Dataset & Guidelines**
