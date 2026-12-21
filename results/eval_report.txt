@@ -1,0 +1,48 @@
+Nepali NER Evaluation Report (strict span-exact entity-level)
+====================================================================
+Split sizes: train=139  dev=30  test=31
+Selected regularization C (via dev micro-F1): 1.0
+
+Gazetteer Baseline (test)
+--------------------------------------------------------------------
+Type      Precision     Recall         F1    Support
+PER          1.0000     0.6667     0.8000         12
+LOC          0.7500     0.8571     0.8000         21
+ORG          0.5385     0.3500     0.4242         20
+MICRO        0.7333     0.6226     0.6735         53
+MACRO        0.7628     0.6246     0.6747          -
+Errors: {'boundary_error': 9, 'type_confusion': 0, 'missed_entity': 11, 'spurious_entity': 3} | Invalid BIO transitions: 0
+Latency: mean=0.0436 ms, p95=0.0524 ms
+Sample errors:
+  - [boundary_error] sent=0 gold={'text': 'नेपाल विद्युत प्राधिकरण', 'label': 'ORG'} pred={'text': 'विद्युत प्राधिकरण', 'label': 'ORG'}
+  - [missed_entity] sent=0 gold={'text': 'मर्स्याङ्दी', 'label': 'LOC'} pred=None
+  - [spurious_entity] sent=0 gold=None pred={'text': 'नेपाल', 'label': 'LOC'}
+  - [missed_entity] sent=1 gold={'text': 'प्रकाश दाहाल', 'label': 'PER'} pred=None
+  - [missed_entity] sent=4 gold={'text': 'राष्ट्रिय समाचार समिति', 'label': 'ORG'} pred=None
+  - [boundary_error] sent=6 gold={'text': 'सशस्त्र प्रहरी क्लब', 'label': 'ORG'} pred={'text': 'प्रहरी क्लब', 'label': 'ORG'}
+
+Trained Sequence Tagger (test)
+--------------------------------------------------------------------
+Type      Precision     Recall         F1    Support
+PER          1.0000     0.6667     0.8000         12
+LOC          0.8182     0.8571     0.8372         21
+ORG          0.8000     0.6000     0.6857         20
+MICRO        0.8444     0.7170     0.7755         53
+MACRO        0.8727     0.7079     0.7743          -
+Errors: {'boundary_error': 7, 'type_confusion': 0, 'missed_entity': 8, 'spurious_entity': 0} | Invalid BIO transitions: 0
+Latency: mean=0.6838 ms, p95=0.7616 ms
+Sample errors:
+  - [missed_entity] sent=0 gold={'text': 'मर्स्याङ्दी', 'label': 'LOC'} pred=None
+  - [missed_entity] sent=1 gold={'text': 'प्रकाश दाहाल', 'label': 'PER'} pred=None
+  - [boundary_error] sent=4 gold={'text': 'राष्ट्रिय समाचार समिति', 'label': 'ORG'} pred={'text': 'राष्ट्रिय', 'label': 'ORG'}
+  - [boundary_error] sent=9 gold={'text': 'अन्तर्राष्ट्रिय क्रिकेट परिषद्', 'label': 'ORG'} pred={'text': 'अन्तर्राष्ट्रिय', 'label': 'LOC'}
+  - [boundary_error] sent=10 gold={'text': 'पोखरा राइनोज', 'label': 'ORG'} pred={'text': 'पोखरा', 'label': 'LOC'}
+  - [boundary_error] sent=14 gold={'text': 'महेन्द्र रत्न बहुमुखी क्याम्पस', 'label': 'ORG'} pred={'text': 'बहुमुखी क्याम्पस', 'label': 'ORG'}
+
+Unseen Demo Prediction (trained tagger)
+--------------------------------------------------------------------
+Text: डा. प्रवीण अधिकारी ले विराटनगर स्थित कोशी अस्पताल बाट काठमाडौं महानगरपालिका को स्वास्थ्य अभियान बारे जानकारी दिए ।
+  - प्रवीण अधिकारी [PER] (4:18)
+  - विराटनगर [LOC] (22:30)
+  - कोशी अस्पताल [ORG] (37:49)
+  - काठमाडौं [LOC] (54:62)
